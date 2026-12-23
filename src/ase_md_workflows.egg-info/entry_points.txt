@@ -1,0 +1,2 @@
+[console_scripts]
+ase-md = ase_md_workflows.cli:main
